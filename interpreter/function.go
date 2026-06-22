@@ -29,7 +29,7 @@ func (f function) call(interpreter *Interpreter, args []interface{}) (returnVal 
 					returnVal = f.closure.GetAt(0, "this")
 					return
 				}
-				returnVal = v.value
+				returnVal = v.Value
 				return
 			}
 			panic(err)

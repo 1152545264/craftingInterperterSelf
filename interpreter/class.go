@@ -29,7 +29,7 @@ func (c class) call(interpreter *Interpreter, arguments []interface{}) interface
 	interpreter.environment = c.env
 	for _, field := range c.fields {
 		value := interpreter.evaluate(field.Value)
-		in.insert(field.Name, value)
+		in.set(field.Name, value)
 	}
 	interpreter.environment = previous
 
